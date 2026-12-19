@@ -5,7 +5,7 @@ const ids = new Set([
 
 const input = $("#inputBox");
 const status = $("<p>");
-status.append(input);
+input.after(status);
 $(function () {
   input.on("input", function () {
     const raw = input.val();
