@@ -13,7 +13,7 @@ $(function () {
     if (empty) {
       status.text("");
     } else {
-      const value = raw.trim().replace(/^(?:https?:)?\/\/(?:www\.)?/i, "");
+      const value = raw.trim().replace(/^(?:https?:)?(\/\/)?(?:www\.)?/i, "");
       const exists = ids.has(value);
       status.text(exists 
                   ? "It's a rickroll." 
