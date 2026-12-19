@@ -1,5 +1,7 @@
 const ids = new Set([
-  "
+  "//message.style/e/lSt7bpdw",
+  "//www.youtube.com/watch?v=dQw4w9WgXcQ",
+]);
 
 $(function () {
   $("#inputBox").on("input", function () {
