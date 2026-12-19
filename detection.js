@@ -9,7 +9,7 @@ input.after(status);
 $(function () {
   input.on("input", function () {
     const raw = input.val();
-    const empty = (raw === "");
+    const empty = (raw.trim() === "");
     if (empty) {
       status.text("");
     } else {
