@@ -16,8 +16,8 @@ $(function () {
       const value = raw.trim().replace(/^(?:https?:)?\/\/(?:www\.)?/i, "");
       const exists = ids.has(value);
       status.text(exists 
-                  ? "This link is a rickroll." 
-                  : "This link is not stored in the database.");
+                  ? "It's a rickroll." 
+                  : "May or may not be a rickroll.");
     };
   });
 });
