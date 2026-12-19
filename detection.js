@@ -26,6 +26,5 @@ $(function () {
                   : exists 
                     ? "It's a rickroll" 
                     : "May or may not be a rickroll");
-    };
   });
 });
