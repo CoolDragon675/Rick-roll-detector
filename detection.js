@@ -1,6 +1,6 @@
 const ids = new Set([
-  "//message.style/e/lSt7bpdw",
-  "//youtube.com/watch?v=dQw4w9WgXcQ",
+  "message.style/e/lSt7bpdw",
+  "youtube.com/watch?v=dQw4w9WgXcQ",
 ]);
 
 const input = $("#inputBox");
@@ -13,7 +13,7 @@ $(function () {
     if (empty) {
       status.text("");
     } else {
-      const value = raw.trim().replace(/^(?:https?:)?\/\/(?:www\.)?/i, "//");
+      const value = raw.trim().replace(/^(?:https?:)?\/\/(?:www\.)?/i, "");
       const exists = ids.has(value);
       status.text(exists 
                   ? "This link is a rickroll." 
